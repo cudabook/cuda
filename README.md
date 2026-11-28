@@ -1,1 +1,1 @@
-# cuda
+# cuda  init readme.txt
